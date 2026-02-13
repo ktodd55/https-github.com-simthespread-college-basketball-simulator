@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SimTheSpread</title>
+</head>
+<body>
+
+<h1>SimTheSpread</h1>
+<p>Upload team stats CSV to simulate a game.</p>
+
+<input type="file" id="csvFile">
+<br><br>
+
+<select id="team1"></select>
+<select id="team2"></select>
+
+<br><br>
+<button onclick="simulateGame()">Simulate</button>
+
+<h2 id="result"></h2>
+
+<script>
+let teams = {};
+
+function simulateGame() {
+  document.getElementById("result").innerText =
+    "Simulation logic coming next...";
+}
+</script>
+
+</body>
+</html>
